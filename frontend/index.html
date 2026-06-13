@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoomAI | Synthetic Fashion</title>
+    <!-- Modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Our custom styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <header>
+            <h1 class="logo">Loom<span class="gradient-text">AI</span></h1>
+            <p class="subtitle">Synthetic Fashion Generation via GANs</p>
+        </header>
+        
+        <main>
+            <div class="glass-panel">
+                <div class="image-wrapper">
+                    <img id="generated-image" src="hero.png" alt="Generated Fashion Concept">
+                    <div class="loader" id="loader"></div>
+                </div>
+                
+                <div class="controls">
+                    <button id="generate-btn" class="glow-button">
+                        <span class="btn-text">Generate Design</span>
+                    </button>
+                    <p class="status-text" id="status">Click to synthesize a structural concept</p>
+                </div>
+            </div>
+            
+            <section class="info-section glass-panel">
+                <h2>Problem Statement</h2>
+                <p>
+                    In the creative and fashion design industry, rapid ideation can be a bottleneck. Designers constantly need new shapes, textures, and concepts. 
+                    The manual process of sketching structural silhouettes is time-consuming. 
+                </p>
+                <p>
+                    <strong>LoomAI</strong> aims to solve this by utilizing a Generative Adversarial Network (GAN) trained on fashion datasets. 
+                    It autonomously synthesizes novel, low-resolution clothing designs to serve as rapid, inspirational starting points for human designers.
+                </p>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Designed for AI-assisted structural prototyping</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
